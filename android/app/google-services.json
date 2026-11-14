@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "458386907897",
+    "project_id": "winwineg-b8f7a",
+    "storage_bucket": "winwineg-b8f7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458386907897:android:9794bbe600c9bcf9227828",
+        "android_client_info": {
+          "package_name": "com.winwineg.winwin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "458386907897-f0cuorr8c1sqom3ou5nnlh9v5lf6v95k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo839sk2vp-1P55y3c1RLpH6fuM4o6sow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "458386907897-f0cuorr8c1sqom3ou5nnlh9v5lf6v95k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "458386907897-o0mvb2kljmll6962pbs24pm8nss3kh99.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.winwinApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
