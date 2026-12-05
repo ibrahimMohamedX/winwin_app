@@ -183,6 +183,8 @@ abstract class NetworkExceptions with _$NetworkExceptions implements Exception {
             case DioExceptionType.badCertificate:
               networkExceptions = const NetworkExceptions.methodNotAllowed();
               break;
+            case DioExceptionType.transformTimeout:
+              networkExceptions = const NetworkExceptions.methodNotAllowed();
           }
         } else if (error is SocketException) {
           networkExceptions = const NetworkExceptions.noInternetConnection();
